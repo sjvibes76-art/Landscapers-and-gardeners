@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Stone Landscapes",
+  "description": "Full-service landscaping, lawn care, landscape design, hardscaping, and garden maintenance serving Austin, TX and surrounding communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
